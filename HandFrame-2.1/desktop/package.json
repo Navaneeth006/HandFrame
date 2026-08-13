@@ -1,0 +1,39 @@
+{
+  "name": "handframe-2",
+  "version": "2.1.0",
+  "description": "HandFrame 2.1 standalone gesture FX studio",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.handframe.handframe",
+    "productName": "HandFrame",
+    "files": [
+      "main.js",
+      "../web/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "mac": {
+      "target": "dmg"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  }
+}
